@@ -7,7 +7,8 @@ import type { Localizable } from '@/data/localized'
 export const profile = {
   name: 'Herman Andrés Echeverría Rojas',
   shortName: 'Andrés Echeverría',
-  // Aún no se gradúa: el título describe su enfoque, no un grado obtenido
+  // Carrera concluida en dic. 2026; solo falta el acto de graduación donde se entrega
+  // el título, así que este título describe su enfoque, no un grado conferido
   title: {
     es: 'Desarrollador front-end y de bases de datos',
     en: 'Front-end & Database Developer',
@@ -22,8 +23,8 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/herman-andr%C3%A9s-echeverria-rojas-501180256/',
   },
   summary: {
-    es: 'Estudiante de último año de Ingeniería en Sistemas, enfocado en front-end y bases de datos. Experiencia en soporte y consultoría, implementación de Odoo y migración de datos con SQL y Python. Certificado en gestión de proyectos (PMI, IBM) y en Docker (Compose y Swarm), con formación en ciberseguridad (Cisco).',
-    en: 'Final-year Systems Engineering student focused on front-end and databases. Experience in support and consulting, Odoo implementation, and data migration with SQL and Python. Certified in project management (PMI, IBM) and Docker (Compose and Swarm), with cybersecurity training (Cisco).',
+    es: 'Egresado de Ingeniería en Sistemas (UNIS, 2026), enfocado en front-end y bases de datos. Experiencia en soporte y consultoría, implementación de Odoo y migración de datos con SQL y Python. Certificado en gestión de proyectos (PMI, IBM) y en Docker (Compose y Swarm), con formación en ciberseguridad (Cisco).',
+    en: 'Systems Engineering graduate (UNIS, completed December 2026), focused on front-end and databases. Experience in support and consulting, Odoo implementation, and data migration with SQL and Python. Certified in project management (PMI, IBM) and Docker (Compose and Swarm), with cybersecurity training (Cisco).',
   } satisfies Localizable,
   education: [
     {
@@ -33,8 +34,8 @@ export const profile = {
         en: 'B.S. in Systems and Computer Science Engineering',
       } satisfies Localizable,
       period: {
-        es: '2021 — 2026 · último semestre',
-        en: '2021 — Expected 2026',
+        es: '2021 — 2026 · carrera concluida',
+        en: '2021 — 2026 · Completed, graduation ceremony pending',
       } satisfies Localizable,
     },
   ],

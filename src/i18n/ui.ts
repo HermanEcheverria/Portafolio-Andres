@@ -18,7 +18,7 @@ export const ui = {
     'nav.skip': 'Saltar al contenido',
     'hero.eyebrow': 'Lámina 0 · Retrato del autor',
     'hero.lead':
-      'Ingeniero en Sistemas y Ciencias de la Computación en formación, enfocado en front-end y bases de datos. Trabajo ordenado y limpio, como un grabado:',
+      'Recién egresado de Ingeniería en Sistemas y Ciencias de la Computación, enfocado en front-end y bases de datos. Trabajo ordenado y limpio, como un grabado:',
     'hero.accent': 'cada línea tiene un propósito.',
     'hero.cta.projects': 'Ver las láminas',
     'hero.cta.cv': 'Ver CV',
@@ -104,7 +104,7 @@ export const ui = {
     'nav.skip': 'Skip to content',
     'hero.eyebrow': 'Plate 0 · Portrait of the author',
     'hero.lead':
-      'Systems and Computer Science engineer in training, focused on front-end and databases. I work in an orderly, clean way, like an engraving:',
+      'Recent Systems and Computer Science Engineering graduate, focused on front-end and databases. I work in an orderly, clean way, like an engraving:',
     'hero.accent': 'every line has a purpose.',
     'hero.cta.projects': 'See the plates',
     'hero.cta.cv': 'Résumé',
